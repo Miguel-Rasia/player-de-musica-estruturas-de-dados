@@ -1,0 +1,9 @@
+PROJECT_NAME           = "Player de Musica - Estruturas de Dados"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = src README.md
+FILE_PATTERNS          = *.h *.c *.md
+USE_MDFILE_AS_MAINPAGE = README.md
+GENERATE_LATEX         = NO
+EXTRACT_ALL            = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+RECURSIVE              = NO
